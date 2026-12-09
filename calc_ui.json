@@ -1,0 +1,49 @@
+{
+  "title": "Rabbit JSON Calc — White/Gray Square UI",
+  "theme": {
+    "bg_color": "#e6e8eb",
+    "display_bg": "#ffffff",
+    "display_border": "#8c939e",
+    "text_color": "#1c1f24",
+    "muted_text": "#4b525c",
+    "num_btn_bg": "#ffffff",
+    "num_btn_border": "#b4bac2",
+    "op_btn_bg": "#cfd4dc",
+    "op_btn_border": "#7d8590",
+    "action_btn_bg": "#dde1e7",
+    "action_btn_border": "#8c939e",
+    "equal_btn_bg": "#bfc6d0",
+    "equal_btn_border": "#68707a"
+  },
+  "rows": [
+    [
+      {"key": "C", "type": "action"},
+      {"key": "⌫", "type": "action"},
+      {"key": "%", "type": "op"},
+      {"key": "/", "type": "op"}
+    ],
+    [
+      {"key": "7", "type": "num"},
+      {"key": "8", "type": "num"},
+      {"key": "9", "type": "num"},
+      {"key": "*", "type": "op"}
+    ],
+    [
+      {"key": "4", "type": "num"},
+      {"key": "5", "type": "num"},
+      {"key": "6", "type": "num"},
+      {"key": "-", "type": "op"}
+    ],
+    [
+      {"key": "1", "type": "num"},
+      {"key": "2", "type": "num"},
+      {"key": "3", "type": "num"},
+      {"key": "+", "type": "op"}
+    ],
+    [
+      {"key": "0", "type": "num", "colspan": 2},
+      {"key": ".", "type": "num"},
+      {"key": "=", "type": "equal"}
+    ]
+  ]
+}
